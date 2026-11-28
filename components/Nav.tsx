@@ -7,6 +7,7 @@ const navigation = [
   { name: 'CV', href: '/cv' },
   { name: 'Cover Letter', href: '/cl' },
   { name: 'Portfolio', href: '/projects' },
+  { name: 'AI Feature', href: '/ai' },
 ]
 
 const Nav: FC = () => (
